@@ -18,11 +18,12 @@ import os
 #    the dash pivots the sentence from complaint to verdict in one breath.
 # 5. Fresh, not a pun (criterion 5): no 'up-lifting' wordplay — the humour is the
 #    elevator having opinions about its passengers, which nobody expects it to have.
+# REVISION v2: replaced the generic 'judge you' ending with petty revenge only an elevator can take — it controls the floor order. The turn now uses the elevator's own power (dropping you off last), so the joke could come from no other machine; also fixed the ASCII hyphen to a proper em dash.
 # The parts below are joined with single spaces; the entry is one line.
 PARTS = {
     "announcement": 'Doors closing.',
     "observation": "Pressing the button twice won't make me faster",
-    "turn": '- but it will make me judge you.',
+    "turn": '— it just tells me who to drop off last.',
 }
 
 

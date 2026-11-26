@@ -4,6 +4,6 @@
 
 # What the Elevator Would Say
 
-Doors closing. Pressing the button twice won't make me faster - but it will make me judge you.
+Doors closing. Pressing the button twice won't make me faster — it just tells me who to drop off last.
 
-> Doors closing. Pressing the button twice won't make me faster - but it will make me judge you.
+> Doors closing. Pressing the button twice won't make me faster — it just tells me who to drop off last.
