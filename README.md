@@ -4,6 +4,17 @@
 
 # What the Elevator Would Say
 
-Doors closing. Pressing the button twice won't make me faster — it just tells me who to drop off last.
+The elevator speaks for itself. It opens with its stock announcement,
+then turns petty: pressing the button twice does not make it faster —
+it only tells the elevator who to drop off last. Every passenger has
+pressed the button twice.
+
+## Entry
 
 > Doors closing. Pressing the button twice won't make me faster — it just tells me who to drop off last.
+
+## Run
+
+```sh
+python3 main.py   # writes the entry to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output)
+```
